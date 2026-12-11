@@ -7,9 +7,13 @@ hii! you can check some of my projects in **starred lists**, also pinned some of
 ### CV's
 
 <p align="center">
-  <a href="./src/Matvey_Chernyakov_CV_updated.pdf"><img src="./src/CV_ICON.png" width="32" alt=""> <strong>DEV + SRE CV</strong></a>
-  &emsp;
-  <a href="./src/Matvey_Chernyakov_Academic_CV.pdf"><img src="./src/CV_ICON.png" width="32" alt=""> <strong>Science CV</strong></a>
+  <a href="./src/Matvey_Chernyakov_CV_updated.pdf">
+    <ruby><strong>DEV&nbsp;+&nbsp;SRE&nbsp;CV</strong><rt><img src="./src/CV_ICON.png" width="50" alt=""></rt></ruby>
+  </a>
+  &emsp;&emsp;
+  <a href="./src/Matvey_Chernyakov_Academic_CV.pdf">
+    <ruby><strong>Science&nbsp;CV</strong><rt><img src="./src/CV_ICON.png" width="50" alt=""></rt></ruby>
+  </a>
 </p>
 
 ### Links
