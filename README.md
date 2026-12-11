@@ -6,37 +6,10 @@ hii! you can check some of my projects in **starred lists**, also pinned some of
 
 ### CV's
 
-Click on the pictures to follow the links ^-^
-
-<div align="left">
-  <table border="0">
-    <tr style="border: none;">
-      <!--
-      <td align="center" style="border: none;">
-        <a href="CVs/cv2"><img src="/src/CV_ICON.png" width="50"></a><br />LinkedIn
-      </td>
-      -->
-      <td align="center" style="border: none;">
-        <a href="https://career.habr.com/san4o_pan4o"><img src="/src/CV_ICON.png" width="50"></a><br />DEV+SRE CV
-      </td>
-      <td align="center" style="border: none;">
-        <a href="https://ekaterinburg.hh.ru/resume/3ec007a0ff0fff453b0039ed1f695256425179"><img src="/src/CV_ICON.png" width="50"></a><br />Science CV
-      </td>
-      <td align="center" style="border: none;">
-        <a href="https://disk.yandex.com/d/Jb3I7pkP2E98DA"><img src="/src/Achievements_ICON.png" width="50"></a><br />Achievements / Достижения
-      </td>
-    </tr>
-  </table>
-</div>
-
 <p align="center">
-  <a href="./src/Matvey_Chernyakov_CV_updated.pdf">
-    <img src="./src/CV_ICON.png" height="28" alt=""><img src="https://img.shields.io/badge/DEV%20%2B%20SRE%20CV-3451F0?style=for-the-badge" height="28" alt="DEV + SRE CV">
-  </a>
-  &nbsp;&nbsp;
-  <a href="./src/Matvey_Chernyakov_Academic_CV.pdf">
-    <img src="./src/CV_ICON.png" height="28" alt=""><img src="https://img.shields.io/badge/Science%20CV-087F7A?style=for-the-badge" height="28" alt="Science CV">
-  </a>
+  <a href="./src/Matvey_Chernyakov_CV_updated.pdf"><img src="./src/CV_ICON.png" width="32" alt=""> <strong>DEV + SRE CV</strong></a>
+  &emsp;
+  <a href="./src/Matvey_Chernyakov_Academic_CV.pdf"><img src="./src/CV_ICON.png" width="32" alt=""> <strong>Science CV</strong></a>
 </p>
 
 ### Links
