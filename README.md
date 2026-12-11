@@ -64,7 +64,7 @@ Python Backend Dev w/ SRE exp ✨
 <!--
 **mruax/mruax** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-<--<details> <summary open></summary></details> -->
+<details> <summary open></summary></details> 
 
 ### Hi there 👋
 
