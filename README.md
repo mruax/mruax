@@ -29,6 +29,16 @@ Click on the pictures to follow the links ^-^
   </table>
 </div>
 
+<p align="center">
+  <a href="./src/Matvey_Chernyakov_CV_updated.pdf">
+    <img src="./src/CV_ICON.png" height="28" alt=""><img src="https://img.shields.io/badge/DEV%20%2B%20SRE%20CV-3451F0?style=for-the-badge" height="28" alt="DEV + SRE CV">
+  </a>
+  &nbsp;&nbsp;
+  <a href="./src/Matvey_Chernyakov_Academic_CV.pdf">
+    <img src="./src/CV_ICON.png" height="28" alt=""><img src="https://img.shields.io/badge/Science%20CV-087F7A?style=for-the-badge" height="28" alt="Science CV">
+  </a>
+</p>
+
 ### Links
 
 [![leetcode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06)](https://leetcode.com/u/mateus4444/)
