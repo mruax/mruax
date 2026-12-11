@@ -46,15 +46,13 @@ Python Backend Dev w/ SRE exp ✨
 
 ### Contributing
 
-<details>Projects <-- <summary open></summary> -->
+Projects <--<details> <summary open></summary></details> -->
 
    1. [Scientific research work (Дипломная работа)](https://github.com/rottenpearr/lattice_definition)
    2. [Хакатон ФТИ 2024](https://github.com/mruax/KIKORIKI_hackathon)
    3. [Хакатон Сбер Уральский код 2024](https://github.com/m3kskssssssss/web-uralsky-pelmeni)
    4. [Хакатон T1 2025](https://github.com/mruax/T1_Terraform_Hackathon)
    5. [Хакатон Сбер Уральский код 2025](https://github.com/mruax/S_UC_H_2025)
-
-</details>
 
 <!--
 **mruax/mruax** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
